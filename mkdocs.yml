@@ -1,0 +1,5 @@
+site_name: freight-broker Resource
+nav:
+  - Resource overview: index.md
+plugins:
+  - techdocs-core
